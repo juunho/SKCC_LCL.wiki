@@ -1,3 +1,3 @@
-# RAFT, Bonito를 통한 Synthetic Data 생성
+# RAG Evaluation
 
-여기에 RAFT와 Bonito를 이용한 합성 데이터 생성 과정을 설명합니다.
+여기에 RAG 평가 방법 및 결과에 대해 기술합니다.
