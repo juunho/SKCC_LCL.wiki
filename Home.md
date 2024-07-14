@@ -1,5 +1,3 @@
-Welcome to the SKCC_LCL wiki!
-
 # AutoRAG for Domain 프로젝트
 
 기업용 특화 언어 모델의 서비스 제공 과정에서 발생하는 문제점들을 해결하기 위해 도메인별 자동 검색 증강 생성(AutoRAG) 시스템을 개발하였습니다.
