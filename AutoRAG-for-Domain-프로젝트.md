@@ -1,5 +1,5 @@
 ## 주요 구성 요소
-AutoRAG for Domain 프로젝트
+
 - [sLLM을 이용한 도메인 별 데이터 전처리](sLLM-Domain-Data-Preprocessing)
 - [RAFT, Bonito를 통한 Synthetic Data 생성](Synthetic-Data-Generation)
 - [RAG Evaluation](RAG-Evaluation)
