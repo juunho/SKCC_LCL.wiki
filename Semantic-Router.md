@@ -46,4 +46,4 @@
 
 해당 output을 도출하는 과정에서 다음의 그림처럼 시각화된 그림도 확인할 수 있습니다.
 
-![Split](splitter/images/split.png)
+![image](https://github.com/user-attachments/assets/f8417f6f-0e74-43b4-af82-31eaecba3049)
