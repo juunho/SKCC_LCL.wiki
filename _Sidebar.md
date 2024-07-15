@@ -1,4 +1,4 @@
-## [[AutoRAG‐Overview|Home]]
+## [[AutoRAG‐Overview|AutoRAG‐Overview]]
 
 
 ## 기능 소개
