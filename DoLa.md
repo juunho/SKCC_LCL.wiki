@@ -15,7 +15,7 @@
     
 - 모델 해석 관점
     
-    ![Alt text](image.png)
+    ![image](https://github.com/user-attachments/assets/55690c8f-6a64-4294-9ad9-6fe7ff706082)
     
     이전 연구에서 LM의 하위 레이어는 lower-level information(은,는,이,가,한,…)을, 상위 레이어는 semantic information(6.25전쟁, 발생, 연도,…)을 인코딩하는 것으로 나타남. 
     
@@ -23,7 +23,7 @@
     
 
 # DoLa
-![Alt text](image-1.png)
+![image](https://github.com/user-attachments/assets/ad14fa09-48f2-4e1e-8846-e035dafa5885)
 
 위 그림에서 LM은 마지막 layer에서 높은 확률을 가지는 Seattle을 output으로 뱉게 됨. 
 
@@ -31,7 +31,7 @@
 
 → 서로 다른 레이어 간의 확률 분포를 대조하여 이를 교정하면 환각을 줄일 수 있지 않을까?
 
-![Alt text](image-2.png)
+![image](https://github.com/user-attachments/assets/bc995fea-5443-439e-b150-4f718fd38aa7)
 
 위 그림은 마지막 레이어와 이전 레이어들의 JSD(Jenson-Shannon divergence)를 계산한 것임. JSD가 작을 수록 마지막 레이어의 분포와 차이가 적다는 의미를 지님. 
 
