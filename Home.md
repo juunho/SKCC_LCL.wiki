@@ -1,6 +1,6 @@
 ## 주요 구성 요소
 
-- sLLM을 이용한 도메인 별 데이터 전처리]
+- sLLM을 이용한 도메인 별 데이터 전처리
 - RAFT, Bonito를 통한 Synthetic Data 생성
 - RAG Evaluation
 
