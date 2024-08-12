@@ -19,19 +19,21 @@
 <summary>📝 RAFT, Bonito를 통한 Synthetic Data 생성</summary>
 <div markdown="1">
 
-</div>
-</details>
 
 - [[Bonito|Bonito]]
 - [[RAFT|RAFT]]
+
+</div>
+</details>
 
 <details>
 <summary>📝 RAG Evaluation</summary>
 <div markdown="1">
 
-</div>
-</details>
+
 
 - [[DoLa|DoLa]]
 - [[Evaluator|Evaluator]]
 
+</div>
+</details>
